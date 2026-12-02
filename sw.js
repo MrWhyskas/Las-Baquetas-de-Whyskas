@@ -1,6 +1,6 @@
 // Las Baquetas de Whyskas: funciona sin conexión.
 // Primero intenta la red (así siempre tienes la última versión) y, si no hay, usa la copia guardada.
-const CACHE = 'baquetas-v1';
+const CACHE = 'baquetas-v2';
 const SHELL = ['./', './index.html', './manifest.webmanifest', './icon-192.png', './icon-512.png', './apple-touch-icon.png'];
 
 self.addEventListener('install', e => {
